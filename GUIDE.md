@@ -248,7 +248,7 @@ Two honest options:
 
 - **Just a mailto link.** `<a href="mailto:you@example.com">`. Zero moving parts,
   never breaks. Perfectly professional.
-- **A form service.** Formspree or Web3Werk give you an endpoint URL: paste it into
+- **A form service.** Formspree or Web3Forms give you an endpoint URL: paste it into
   `action=""` and the form emails you. Free tier is plenty.
 
 The template includes both — delete whichever you don't use. Don't ship a form that
