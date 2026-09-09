@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- TODO: your name + what you do. This is the browser tab AND what Google shows. -->
+  <title>Your Name — Unity Developer, Training Simulations</title>
+  <meta name="description" content="I build interactive training simulations in Unity. Browser-based, with assessment data at the end." />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       HEADER / NAV   (wireframe: LOGO | TAGLINE ... nav ... socials)
+       ============================================================ -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="#top" class="brand">
+        <span class="brand-mark">YN</span>          <!-- TODO: your initials -->
+        <span class="brand-tagline">Unity &amp; WebGL</span>  <!-- TODO: tagline -->
+      </a>
+
+      <!-- Hamburger button, only visible on small screens. Controlled by js/main.js -->
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primary-nav" class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <ul class="socials">
+        <!-- TODO: replace # with your real links. Delete any you don't use. -->
+        <li><a href="#" aria-label="GitHub">GH</a></li>
+        <li><a href="#" aria-label="LinkedIn">IN</a></li>
+        <li><a href="#" aria-label="itch.io">IO</a></li>
+      </ul>
+
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============================================================
+         HERO   (wireframe: hero image + header text + paragraph + 2 buttons)
+         ============================================================ -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Available for contract work</p>
+
+          <h1>Interactive training simulations, built in Unity.</h1>
+
+          <p class="lead">
+            Procedures your team can practise and fail safely, instead of clicking
+            through slides. Browser-based, with assessment data at the end.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">See the work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <!-- Swap this block for <img src="assets/hero.jpg" alt="..."> once you have
+             a screenshot of a project. A real screenshot beats a placeholder. -->
+        <div class="hero-media" aria-hidden="true">
+          <div class="hero-placeholder">
+            <span>Screenshot of your best project goes here</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT
+         ============================================================ -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+          <div class="prose">
+            <!-- TODO: 2–3 short paragraphs. Write it plainly, in first person.
+                 Say what you build and what you're good at. Do not apologise
+                 for anything, and do not say you're "just starting out". -->
+            <p>
+              I build the systems side of interactive 3D — real-time logic, state
+              machines, physics and interaction. My background is a computer science
+              degree and a master's in game development.
+            </p>
+            <p>
+              I work with asset libraries or alongside an artist for visuals, and focus
+              my own time on the parts that make a simulation actually teach something:
+              the procedure model, the failure states, and the assessment data at the end.
+            </p>
+          </div>
+
+          <aside class="fact-card">
+            <h3>At a glance</h3>
+            <dl>
+              <dt>Based</dt><dd>UK · remote</dd>              <!-- TODO -->
+              <dt>Focus</dt><dd>Unity, WebGL, real-time systems</dd>
+              <dt>Open to</dt><dd>Contract &amp; freelance</dd>
+              <dt>Email</dt><dd><a href="mailto:you@example.com">you@example.com</a></dd>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS
+         ============================================================ -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+          <!-- Group by theme, not by "beginner/expert" bars. Percentage bars are a
+               red flag to anyone technical — nobody is "82% good at C#". -->
+          <article class="skill-card">
+            <h3>Engines &amp; languages</h3>
+            <ul><li>Unity</li><li>C#</li><li>WebGL builds</li><li>Git</li></ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Systems</h3>
+            <ul><li>State machines</li><li>Real-time logic</li><li>Physics &amp; simulation</li><li>Save / telemetry data</li></ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Web</h3>
+            <ul><li>HTML &amp; CSS</li><li>JavaScript</li><li>Responsive layout</li><li>Static deployment</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS  — the most important section on the page
+         ============================================================ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-intro">
+          Each one is deployed and playable in the browser. Live link first, writeup second.
+        </p>
+
+        <div class="projects-grid">
+
+          <!-- ---- PROJECT CARD: copy this whole <article> for each project ---- -->
+          <article class="project-card">
+            <div class="project-thumb">
+              <!-- TODO: <img src="assets/loto.jpg" alt="LOTO simulation screenshot"> -->
+              <span>1600×900 screenshot</span>
+            </div>
+            <div class="project-body">
+              <h3>Lockout/Tagout Training Simulation</h3>
+              <p class="project-tags"><span>Unity</span><span>C#</span><span>WebGL</span></p>
+              <p>
+                A first-person industrial safety procedure with independent energy-source
+                state, a procedure state machine, and consequences for unsafe actions.
+                Every action is logged and scored, with a debrief at the end.
+              </p>
+              <p class="project-links">
+                <a href="#">Play it →</a>
+                <a href="#">Systems writeup</a>
+                <a href="#">Code</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb"><span>1600×900 screenshot</span></div>
+            <div class="project-body">
+              <h3>Project Two</h3>
+              <p class="project-tags"><span>Unity</span><span>WebGL</span></p>
+              <p>TODO: one sentence on the problem it solves, one on how you built it.</p>
+              <p class="project-links">
+                <a href="#">Play it →</a>
+                <a href="#">Writeup</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb"><span>1600×900 screenshot</span></div>
+            <div class="project-body">
+              <h3>Project Three</h3>
+              <p class="project-tags"><span>Unity</span><span>C#</span></p>
+              <p>TODO: one sentence on the problem it solves, one on how you built it.</p>
+              <p class="project-links">
+                <a href="#">Play it →</a>
+                <a href="#">Writeup</a>
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT
+         ============================================================ -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-inner">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-intro">
+          Building something interactive and need the systems side handled? Email is fastest.
+        </p>
+
+        <p class="contact-email">
+          <!-- TODO: your real address -->
+          <a href="mailto:you@example.com">you@example.com</a>
+        </p>
+
+        <!-- OPTIONAL contact form.
+             A plain <form> on a static site does nothing on its own — there's no server
+             to receive it. Either delete this and keep the mailto link above, or point
+             the action at a free form service (Formspree, Web3Forms) and paste your
+             endpoint into action="". -->
+        <form class="contact-form" action="" method="POST">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER  (wireframe: nav repeated + socials)
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav class="nav footer-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <ul class="socials">
+        <li><a href="#" aria-label="GitHub">GH</a></li>
+        <li><a href="#" aria-label="LinkedIn">IN</a></li>
+        <li><a href="#" aria-label="itch.io">IO</a></li>
+      </ul>
+      <p class="copyright">© <span id="year">2026</span> Your Name</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
