@@ -397,8 +397,8 @@ a, .btn {
   .header-inner { position: relative; }
   .hero-inner { grid-template-columns: 1fr; }
   .about-grid { grid-template-columns: 1fr; }
-  .header-inner.nav { display: none; }
-  .header-inner.nav.is-open {
+  .header-inner .nav { display: none; }
+  .header-inner .nav.is-open {
     display: flex;
   flex-direction: column;
   gap: var(--space-2);
